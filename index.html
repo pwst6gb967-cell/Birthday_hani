@@ -1,1 +1,17 @@
-
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Habibi Hani</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="s1" class="page active">
+<h1>Happy Birthday, Habibi Hani ❤️</h1>
+<div id="candle">🕯️</div>
+<button onclick="makeWish()">Make a Wish</button>
+<p id="wish" class="hidden">May every wish you made tonight find its way to you.</p>
+<button id="next1" class="hidden" onclick="showPage(2)">Read My Letter</button>
+</section>
+<section id="s2" class="page"><h2>Your Letter</h2><p>ضعي رسالتك هنا.</p><button onclick="showPage(3)">Photos</button></section>
+<section id="s3" class="page"><h2>Photos</h2><p>أضيفي صورك ونصوصك هنا.</p><button onclick="showPage(4)">Next</button></section>
+<section id="s4" class="page"><div id="thanks"></div><button id="lastBtn" class="hidden" onclick="showPage(5)">One last thing...</button></section>
+<section id="s5" class="page"><img src="your-photo.jpg" style="max-width:100%"><p>No matter where life takes us...<br>this will always be one of my favorite chapters.</p></section>
+<script src="script.js"></script></body></html>
